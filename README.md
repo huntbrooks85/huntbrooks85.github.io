@@ -1,28 +1,33 @@
 # Hunter Brooks — GitHub Pages website
 
-This folder contains a static HTML/CSS recreation of the main content visible on the Wix homepage.
+This is a single-page academic/research portfolio inspired by the visual structure of Jackie Faherty's site, with Hunter Brooks' information and the Pleiades image from the current Wix homepage.
 
-## Before publishing
+## Preview locally
 
-1. The page currently references the two images and CV hosted by your existing Wix site so the first preview resembles the current site.
-2. For a fully independent move (before cancelling Wix), download those two image files and the CV from Wix and save them in `images/` and `documents/`; then change the image and CV links in `index.html` to the local paths (`images/profile.jpg`, `images/research.jpg`, and `documents/Hunter_Brooks_CV.pdf`).
-3. Check the biography and update the Ph.D. year/status if it has changed.
-4. Open `index.html` in a browser to preview the site locally.
+Open `index.html` in a web browser.
 
-The site uses relative links, so it can be published at the root of a GitHub Pages repository named `YOUR-USERNAME.github.io`.
+## Publish
 
-## Publish with GitHub Pages
-
-1. Create a public GitHub repository named exactly `YOUR-USERNAME.github.io` (replace with your GitHub username).
-2. Upload the contents of this folder to the repository root. Do not upload the outer `hunterbrooks_github_pages` folder itself.
-3. In the repository, open **Settings → Pages**.
+1. Create a **public** GitHub repository named `YOUR-GITHUB-USERNAME.github.io`.
+2. Upload the contents of this folder to the repository root (not the containing folder).
+3. Go to **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Choose branch `main` and folder `/ (root)`, then save.
-6. Wait for the Pages deployment to finish. Your site will be at `https://YOUR-USERNAME.github.io`.
+5. Select branch `main` and folder `/ (root)`, then save.
+6. After deployment, visit `https://YOUR-GITHUB-USERNAME.github.io`.
 
-## Files
+## Images and CV
 
-- `index.html` — homepage content and navigation
-- `css/style.css` — layout, colors, typography, and mobile styling
-- `images/` — images used by the page
-- `documents/` — CV PDF
+The Pleiades hero image, profile image, and CV currently load from your existing Wix-hosted assets. This lets the page use the same Pleiades image already on your Wix site without changing the image.
+
+For a completely independent move away from Wix, download those assets and place them in this repository:
+- `images/pleiades.jpg`
+- `images/profile.jpg`
+- `documents/Hunter_Brooks_CV.pdf`
+
+Then update the URLs in `index.html` and `css/style.css` to use those local files. In `css/style.css`, replace the remote image URL in `.hero-image` with `url('../images/pleiades.jpg')`.
+
+## Customize
+
+- Main content and navigation: `index.html`
+- Colors, spacing, typography, and responsive layout: `css/style.css`
+- The research section currently summarizes wide-wavelength spectroscopy, bolometric luminosities, and the L/T transition.

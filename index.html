@@ -3,64 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Hunter Brooks — Astrophysics Graduate Student at the University of Toledo.">
+  <meta name="description" content="Hunter Brooks — astrophysics graduate student studying ultracool dwarfs and brown dwarf atmospheres.">
   <title>Hunter Brooks | Astrophysics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html">Hunter Brooks</a>
+  <header class="topbar">
+    <a class="wordmark" href="#home">HUNTER BROOKS</a>
     <nav aria-label="Main navigation">
-      <a class="active" href="index.html">Home</a>
       <a href="#about">About</a>
-      <a href="documents/Hunter_Brooks_CV.pdf" target="_blank" rel="noopener">CV</a>
+      <a href="#research">Research</a>
+      <a href="#cv">CV</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-copy">
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-image" role="img" aria-label="The Pleiades star cluster"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
         <p class="eyebrow">ASTROPHYSICS · UNIVERSITY OF TOLEDO</p>
         <h1>Hunter Brooks</h1>
-        <p class="subtitle">Astrophysics Graduate Student</p>
-        <p class="intro">I study the wide-wavelength spectra of ultracool dwarfs, using ground- and space-based observations to better understand their fundamental properties and the L/T transition.</p>
-        <div class="hero-actions">
-          <a class="button" href="https://de3a05e0-59e8-4bbd-8d9d-dd494929fbad.filesusr.com/ugd/b9b7db_dab3ea5b9c074f5eb0884867badbc4a7.pdf" target="_blank" rel="noopener">View CV</a>
-          <a class="text-link" href="mailto:hbrooks8@rockets.utoledo.edu">Get in touch ↗</a>
-        </div>
+        <p class="hero-role">Astrophysics Graduate Student</p>
+        <p class="hero-summary">Exploring the atmospheres, fundamental properties, and evolution of ultracool dwarfs.</p>
+        <a class="light-button" href="#about">Explore my work <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="hero-image-wrap">
-        <img class="hero-image" src="https://static.wixstatic.com/media/b9b7db_91d8d8b506e14c248b5b7bfc9514f563~mv2.jpg" alt="Portrait of Hunter Brooks">
-        <p class="image-note">University of Toledo · Department of Physics and Astronomy</p>
+      <div class="hero-caption">The Pleiades · M45</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="intro-copy">
+        <h2>Studying the objects<br>between stars and planets.</h2>
+        <p class="lead">I am an astrophysics graduate student at the University of Toledo studying the wide-wavelength spectra of ultracool dwarfs.</p>
+        <p>Using observations from ground- and space-based telescopes, my research focuses on measuring accurate bolometric luminosities and understanding the physical properties of these cool, faint objects. I also use brown dwarf spectral models to investigate atmospheric behavior across the L/T transition.</p>
+        <p>Outside of research, I enjoy rock climbing and playing video games with friends.</p>
+      </div>
+      <div class="portrait-wrap">
+        <img src="https://static.wixstatic.com/media/b9b7db_91d8d8b506e14c248b5b7bfc9514f563~mv2.jpg/v1/fill/w_360%2Ch_360%2Cal_c%2Cq_80%2Cenc_auto/b9b7db_91d8d8b506e14c248b5b7bfc9514f563~mv2.jpg" alt="Hunter Brooks">
+        <span>Hunter Brooks<br>University of Toledo</span>
       </div>
     </section>
 
-    <section class="content-section" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">A LITTLE ABOUT ME</p>
-        <h2>About</h2>
+    <section class="research section-wrap" id="research">
+      <div class="section-label">02 / RESEARCH</div>
+      <div class="research-content">
+        <h2>Ultracool dwarfs<br>across the spectrum.</h2>
+        <p class="lead">Combining observations across optical, near-infrared, and mid-infrared wavelengths to build a more complete picture of substellar objects.</p>
+        <div class="research-grid">
+          <article class="research-item">
+            <span class="number">01</span>
+            <h3>Wide-wavelength spectroscopy</h3>
+            <p>Assembling optical through mid-infrared spectra to study the spectral energy distributions of ultracool dwarfs.</p>
+          </article>
+          <article class="research-item">
+            <span class="number">02</span>
+            <h3>Bolometric luminosities</h3>
+            <p>Measuring bolometric luminosities by combining spectroscopic data, photometry, and parallax measurements.</p>
+          </article>
+          <article class="research-item">
+            <span class="number">03</span>
+            <h3>The L/T transition</h3>
+            <p>Investigating changes in brown dwarf atmospheres and spectral properties through the L-to-T transition.</p>
+          </article>
+        </div>
       </div>
-      <div class="about-grid">
+    </section>
+
+    <section class="cv-band" id="cv">
+      <div class="cv-inner">
         <div>
-          <p>I am a second-year Ph.D. student at the University of Toledo, where I study the wide-wavelength spectra of ultracool dwarfs. Using both ground- and space-based telescopes, I obtain highly accurate bolometric luminosity measurements for these objects. I also use brown dwarf spectral models to better understand the L/T transition.</p>
-          <p>In my spare time, I enjoy rock climbing (I'm currently working toward V8s) and playing video games with friends.</p>
+          <p class="eyebrow">03 / CURRICULUM VITAE</p>
+          <h2>Academic background<br>&amp; experience.</h2>
+          <p>For a complete overview of my education, research experience, presentations, and other academic activities, see my CV.</p>
         </div>
-        <img class="about-image" src="https://static.wixstatic.com/media/b9b7db_6bb5ffa2f16046e88bf9dae00be46349~mv2.jpg" alt="Astronomy or research image">
+        <a class="outline-button" href="https://de3a05e0-59e8-4bbd-8d9d-dd494929fbad.filesusr.com/ugd/b9b7db_dab3ea5b9c074f5eb0884867badbc4a7.pdf" target="_blank" rel="noopener">View CV <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <p class="eyebrow">STAY CONNECTED</p>
-      <h2>Contact</h2>
-      <p>For questions about my research or potential collaborations, feel free to reach out.</p>
-      <a class="button" href="mailto:hbrooks8@rockets.utoledo.edu">hbrooks8@rockets.utoledo.edu</a>
+    <section class="contact section-wrap" id="contact">
+      <div class="section-label">04 / CONTACT</div>
+      <div class="contact-content">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's talk astronomy.</h2>
+        <p>For questions about my research, collaborations, or other inquiries, feel free to contact me.</p>
+        <a class="email-link" href="mailto:hbrooks8@rockets.utoledo.edu">hbrooks8@rockets.utoledo.edu <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
   <footer>
     <span>© <span id="year"></span> Hunter Brooks</span>
-    <a href="mailto:hbrooks8@rockets.utoledo.edu">Email</a>
+    <span>Astrophysics · University of Toledo</span>
+    <a href="#home">Back to top ↑</a>
   </footer>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>

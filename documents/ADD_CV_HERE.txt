@@ -1,4 +1,0 @@
-Place your current CV PDF in this folder and name it:
-Hunter_Brooks_CV.pdf
-
-The Wix page links to a CV PDF, but it has not been included in this starter package.

@@ -1,7 +1,0 @@
-Add your Wix profile photograph here and name it:
-profile.jpg
-
-Add the astronomy/research image here and name it:
-research.jpg
-
-These are placeholders only; the actual Wix image files have not been downloaded into this package.
