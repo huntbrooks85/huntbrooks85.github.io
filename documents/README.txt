@@ -1,1 +1,1 @@
-The current CV button links to the PDF on your Wix site. Save a local copy here as Hunter_Brooks_CV.pdf if desired.
+Optional: save a local copy of your CV here if you want the site independent of Wix.
